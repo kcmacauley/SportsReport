@@ -1,0 +1,24 @@
+{
+  "unrelatedNewTopLevelField": {"safe": true},
+  "events": [
+    {
+      "id": "401772933",
+      "date": "2026-12-07T01:20Z",
+      "status": {"type": {"description": "Scheduled"}},
+      "links": [{"href": "https://www.espn.com/game/401772933"}],
+      "newEventField": "ignored",
+      "competitions": [
+        {
+          "broadcasts": [
+            {"market": "national", "names": ["NBC", "Peacock"]},
+            {"market": "future", "names": null}
+          ],
+          "competitors": [
+            {"homeAway": "away", "team": {"displayName": "New England Patriots", "id": "17"}},
+            {"homeAway": "home", "team": {"displayName": "Green Bay Packers", "id": "9"}}
+          ]
+        }
+      ]
+    }
+  ]
+}

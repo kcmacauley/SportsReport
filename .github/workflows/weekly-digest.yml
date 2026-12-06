@@ -1,0 +1,57 @@
+name: Weekly sports TV digest
+
+on:
+  schedule:
+    - cron: "7 19 * * 0"
+      timezone: "America/Menominee"
+    - cron: "7 19 * * 3"
+      timezone: "America/Menominee"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Fetch and display the digest without sending email"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-sports-tv-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      EMAIL_TO: ${{ secrets.EMAIL_TO }}
+      HOME_ZIP: ${{ secrets.HOME_ZIP }}
+      TVMEDIA_API_KEY: ${{ secrets.TVMEDIA_API_KEY }}
+      TVMEDIA_LINEUP_IDS: ${{ secrets.TVMEDIA_LINEUP_IDS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -v
+      - name: Validate configuration
+        run: python -m sports_tv_digest --validate-config
+      - name: Build or send digest
+        if: ${{ github.event_name == 'schedule' || inputs.dry_run != true }}
+        run: python -m sports_tv_digest
+      - name: Dry run
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == true }}
+        run: python -m sports_tv_digest --dry-run
+      - name: Upload API diagnostics on failure
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: api-diagnostics-${{ github.run_id }}
+          path: diagnostics/
+          if-no-files-found: ignore
+          retention-days: 14

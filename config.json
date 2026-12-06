@@ -1,0 +1,130 @@
+{
+  "timezone": "America/Menominee",
+  "look_ahead_days": 8,
+  "teams": [
+    {
+      "name": "Boston Red Sox",
+      "sport": "Baseball",
+      "league": "baseball/mlb",
+      "provider": "espn",
+      "provider_team_id": "2",
+      "aliases": ["Red Sox", "BOS"],
+      "enabled": true
+    },
+    {
+      "name": "Boston Bruins",
+      "sport": "Men's Hockey",
+      "league": "hockey/nhl",
+      "provider": "espn",
+      "provider_team_id": "1",
+      "aliases": ["Bruins", "BOS"],
+      "enabled": true
+    },
+    {
+      "name": "New England Patriots",
+      "sport": "Football",
+      "league": "football/nfl",
+      "provider": "espn",
+      "provider_team_id": "17",
+      "aliases": ["Patriots", "NE"],
+      "enabled": true
+    },
+    {
+      "name": "Green Bay Packers",
+      "sport": "Football",
+      "league": "football/nfl",
+      "provider": "espn",
+      "provider_team_id": "9",
+      "aliases": ["Packers", "GB"],
+      "enabled": true
+    },
+    {
+      "name": "Boston Celtics",
+      "sport": "Men's Basketball",
+      "league": "basketball/nba",
+      "provider": "espn",
+      "provider_team_id": "2",
+      "aliases": ["Celtics", "BOS"],
+      "enabled": true
+    },
+    {
+      "name": "Milwaukee Brewers",
+      "sport": "Baseball",
+      "league": "baseball/mlb",
+      "provider": "espn",
+      "provider_team_id": "8",
+      "aliases": ["Brewers", "MIL"],
+      "enabled": true
+    },
+    {
+      "name": "Wisconsin Badgers Football",
+      "sport": "Football",
+      "league": "football/college-football",
+      "provider": "espn",
+      "provider_team_id": "275",
+      "aliases": ["Wisconsin", "Badgers", "WIS"],
+      "enabled": true
+    },
+    {
+      "name": "Wisconsin Badgers Men's Basketball",
+      "sport": "Men's Basketball",
+      "league": "basketball/mens-college-basketball",
+      "provider": "espn",
+      "provider_team_id": "275",
+      "aliases": ["Wisconsin", "Badgers", "WIS"],
+      "enabled": true
+    },
+    {
+      "name": "Wisconsin Badgers Men's Hockey",
+      "sport": "Men's Hockey",
+      "league": "hockey/mens-college-hockey",
+      "provider": "espn",
+      "provider_team_id": "275",
+      "aliases": ["Wisconsin", "Badgers", "WIS"],
+      "enabled": true
+    },
+    {
+      "name": "Wisconsin Badgers Women's Volleyball",
+      "sport": "Women's Volleyball",
+      "league": "volleyball/womens-college-volleyball",
+      "provider": "espn",
+      "provider_team_id": "275",
+      "aliases": ["Wisconsin", "Badgers", "WIS"],
+      "enabled": true
+    }
+  ],
+  "channel_aliases": {
+    "fox": "FOX",
+    "abc/espn+": "ABC / ESPN+",
+    "amazon prime video": "Prime Video",
+    "amazon prime": "Prime Video",
+    "b1g network": "BTN",
+    "big ten network": "BTN",
+    "mlbn": "MLB Network",
+    "nhl net": "NHL Network"
+  },
+  "channel_categories": {
+    "antenna": ["ABC", "CBS", "FOX", "NBC", "PBS", "The CW", "Telemundo", "Univision"],
+    "youtube_tv": [
+      "ABC / ESPN+", "ACC Network", "BTN", "CBS Sports Network", "ESPN", "ESPN2",
+      "ESPNews", "ESPNU", "FS1", "FS2", "Golf Channel", "MLB Network", "NBA TV",
+      "NBC Sports Network", "NFL Network", "NHL Network", "SEC Network", "TBS", "TNT", "truTV", "USA Network"
+    ],
+    "streaming": [
+      "Apple TV+", "B1G+", "ESPN+", "Netflix", "Paramount+", "Peacock", "Prime Video"
+    ],
+    "regional": [
+      "CHSN", "FanDuel SN DET", "FanDuel SN FL", "FanDuel SN IN", "FanDuel SN MW",
+      "FanDuel SN OH", "FanDuel SN SE", "FanDuel SN South", "FanDuel SN Sun",
+      "FanDuel SN WI", "FanDuel SN West", "Marquee Sports Network", "MASN", "MASN2",
+      "MLB.TV", "NBA League Pass", "NESN", "NBC Sports Boston", "SNY", "YES"
+    ]
+  },
+  "unavailable_channels": ["B1G+"],
+  "local_channel_team_ids": {
+    "football/nfl": {
+      "CBS": ["9"],
+      "FOX": ["9"]
+    }
+  }
+}

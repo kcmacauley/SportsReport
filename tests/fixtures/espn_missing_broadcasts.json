@@ -1,0 +1,18 @@
+{
+  "events": [
+    {
+      "id": "123",
+      "date": "2026-12-08T00:00Z",
+      "status": null,
+      "competitions": [
+        {
+          "broadcasts": null,
+          "competitors": [
+            {"team": {"id": "275", "displayName": "Wisconsin Badgers"}, "homeAway": "home"},
+            {"team": {"id": "356", "displayName": "Illinois Fighting Illini"}, "homeAway": "away"}
+          ]
+        }
+      ]
+    }
+  ]
+}
