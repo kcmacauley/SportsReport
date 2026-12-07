@@ -25,13 +25,8 @@ jobs:
   digest:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
-    env:
-      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
-      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-      EMAIL_TO: ${{ secrets.EMAIL_TO }}
-      HOME_ZIP: ${{ secrets.HOME_ZIP }}
-      TVMEDIA_API_KEY: ${{ secrets.TVMEDIA_API_KEY }}
-      TVMEDIA_LINEUP_IDS: ${{ secrets.TVMEDIA_LINEUP_IDS }}
+    enviornment:
+      name: sportsreport
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
